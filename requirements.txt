@@ -1,0 +1,7 @@
+numpy>=2.2,<3
+scipy>=1.15,<2
+scikit-learn>=1.6,<2
+h5py>=3.12,<4
+Pillow>=11,<14
+torch>=2.9,<3
+opencv-python-headless>=4.12,<6
